@@ -1,1 +1,1 @@
-linux android
+linux android windows windowsstore
